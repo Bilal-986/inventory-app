@@ -1,0 +1,50 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pytest_cache/
+*.sqlite3
+
+# Backend virtual env
+backend/env/
+backend/.venv/
+.venv/
+env/
+
+# Django database and media
+backend/db.sqlite3
+media/
+staticfiles/
+
+# Node / Frontend
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+
+# Environment & secrets
+.env
+*.env
+.env.*
+
+# Local-only docs
+project-info.txt
+
+# Vite/Turbo/Next caches
+.vite/
+.next/
+.turbo/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Git
+.git/ 
